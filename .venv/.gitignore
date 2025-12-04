@@ -1,0 +1,6 @@
+# created by virtualenv automatically
+data.txt
+encrp.txt
+*.log
+__pycache__/
+
